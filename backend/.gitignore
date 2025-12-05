@@ -1,0 +1,7 @@
+node_modules
+dist
+.env
+*.log
+
+# Database files (uncomment to exclude from git)
+# data/properties.json
